@@ -77,9 +77,3 @@ the story clearly.
 4. Alternative if you don't want a public link: use **Share** to generate a link that
    requires a Microsoft/Power BI account to view
 
-## 8. Add the Link to GitHub
-Add this line to the main `README.md`:
-```markdown
-## Live Dashboard
-🔗 [View the interactive Power BI dashboard](PASTE_YOUR_PUBLISH_TO_WEB_LINK_HERE)
-```
